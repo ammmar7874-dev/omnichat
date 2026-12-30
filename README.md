@@ -30,7 +30,7 @@ free / my-own-key / demo, with a real free-connection test button.
 > popularised by [LibreChat](https://github.com/danny-avila/LibreChat) (MIT,
 > ~48k stars). All code here is original — no LibreChat source was copied.
 
-**Demo login:** `demo@omnichat.app` / `demo1234` · **Zero paid keys required.**
+**Zero paid keys required.**
 
 ## What actually works
 
@@ -101,7 +101,7 @@ mode; the demo does not require a database.
 
 - Next.js 15 (App Router) + TypeScript + React 19, hand-written CSS design system (no UI kit).
 - Seeded demo state in the browser (`localStorage`) so the live demo runs with zero keys and zero cost; numbers on screen are computed from that data.
-- Node.js API routes under the app's `api/` folder mirror the domain for health/stats/data checks.
+- Node.js API routes under `src/app/api/` mirror the domain for health/stats/data checks.
 - `db/schema.sql` (+ seed where present) is the PostgreSQL schema for a production deployment on a free tier such as Neon or Supabase.
 - `services/api/` — optional Python FastAPI service (see below); the web demo does not depend on it.
 
@@ -121,4 +121,3 @@ No environment variables are required for the demo.
 
 MIT © 2026 Muhammad Ammar Amjad. See [LICENSE](LICENSE).
 
-Pattern inspiration: LibreChat (MIT). Original code; no source copied.
